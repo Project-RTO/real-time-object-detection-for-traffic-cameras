@@ -1,2 +1,4 @@
-// Paste the public or unlisted YouTube presentation URL between the quotes.
-window.TRAFFIC_VISION = { presentationUrl: "" };
+
+window.TRAFFIC_VISION = {
+    presentationUrl: "https://youtu.be/zkqK6TmLUbI"
+};
